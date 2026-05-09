@@ -1,0 +1,17 @@
+# Core
+pandas>=1.5.0
+numpy>=1.24.0
+pytz>=2023.3
+
+# LangGraph - FIXED VERSION
+langgraph==0.0.8
+
+# LangChain (required for LangGraph)
+langchain>=0.0.300
+
+# MT5 Integration
+MetaTrader5>=5.0.45
+
+# Data & Visualization
+matplotlib>=3.7.0
+Pillow>=10.0.0
